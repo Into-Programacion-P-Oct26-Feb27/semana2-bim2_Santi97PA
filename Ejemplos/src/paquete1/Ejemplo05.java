@@ -31,7 +31,7 @@ public class Ejemplo05 {
             System.out.printf("Subíndice o Índice %d, con valor %d\n",
                     i, arreglo1[i]);
         }
-        
+        //hola prueba
     }
 
 }
